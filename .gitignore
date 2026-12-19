@@ -1,0 +1,13 @@
+# Secrets & local runtime data (NEVER commit!)
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.ogg
+*.mp3
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+
+landing/live.html
