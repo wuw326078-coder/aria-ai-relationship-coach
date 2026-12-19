@@ -1,7 +1,6 @@
 # Aria — 24/7 AI Relationship & Texting Coach (Telegram Bot + Landing Page)
 
-> **Created by:** Shaowei Wu (WSW) — HAZELHOLLOW REUTERSKIOLD LLC  
-> **Built with:** Antigravity AI  
+> **Created by:** AACE  
 > **Project Type:** Commercial AI Private-Domain Telegram Bot + High-Converting Standalone Landing Page  
 
 ---
@@ -65,4 +64,4 @@ aria-ai-relationship-coach/
 ---
 
 ## License
-MIT License — free to use, fork, and customize with attribution to **Shaowei Wu (WSW)**.
+MIT License — free to use, fork, and customize with attribution to **AACE**.

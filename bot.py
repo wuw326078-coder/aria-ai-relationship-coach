@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Aria — 24/7 AI Relationship & Texting Coach Telegram Bot
-Author: Shaowei Wu (WSW) — Built with Antigravity AI
+Author: AACE
 Features:
   - Ultra-natural human texting tone, real boundaries & attitude (no robotic essays)
   - Dynamic human reading/typing/recording delays (never instant-replies like a bot)
